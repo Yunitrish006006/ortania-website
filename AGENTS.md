@@ -1,0 +1,2 @@
+# Agent instructions
+Implement only Phase 0 until acceptance review. Flutter Wasm + JS fallback, semantic HTML from shared Content AST, Provider, user_ui_settings Host Adapter, pure Dart domain logic and TypeScript Workers. Pin verified dependencies. Do not modify other repositories or deploy production. Never invent source IDs, release data or test results. Report WEB IDs, actual tests, blockers and deviations. The 527-ID specification archive is pending import; do not infer missing requirements.

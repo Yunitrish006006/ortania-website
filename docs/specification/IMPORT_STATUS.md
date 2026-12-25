@@ -1,0 +1,2 @@
+# Specification import status
+Design baseline v1.0: WEB-001–521 plus WEB-337-1–6 (527 IDs). The existing ZIP contains reconstructed summaries, 15 ADRs and draft contracts; original wording is not fully verified. Full archive import is pending. Do not treat this status file as the master specification. No production implementation or tests have been completed.
